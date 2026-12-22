@@ -12,6 +12,6 @@
     "@overleaf/promise-utils": "*",
     "@overleaf/settings": "*",
     "east": "2.0.3",
-    "mongodb": "6.12.0"
+    "mongodb": "7.9.0"
   }
 }
